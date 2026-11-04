@@ -61,6 +61,8 @@ Decide before the visibility check, because the check, the email and the price a
 | Job-to-be-done | "what tool should I use to [the job their product does]" |
 | Fit | "[category] software for [industry / size / region]", "does [category] tool integrate with [tool their buyers use]" |
 
+**Scan hygiene:** ask ChatGPT in a Temporary Chat (`chatgpt.com/?temporary-chat=true`), one question per chat, because a normal chat carries the last question into the next answer. ChatGPT also localises to the scanner's IP, so phrase at least the category and job-to-be-done questions as the lead's real buyer, with a city and company size (a US buyer if they sell mainly into the US). The email names only the engines you actually asked.
+
 **Run them in the real engines**, not just as yourself: ChatGPT, Gemini, Perplexity, Claude and Google AI Mode, through the browser where Josh is signed in. Your own answer as Claude counts as one engine. For each question record the named list, where the lead sits, how it's described, and which sources get cited. **Every competitor named in the email comes from this scan**, and every finding is from a scan actually run on this company that day. Never list Copilot as an engine.
 
 **What to look at on their site and around it** (feeds the pain points):
