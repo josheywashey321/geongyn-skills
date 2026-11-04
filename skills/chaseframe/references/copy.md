@@ -27,6 +27,8 @@ Starting points, not conclusions — verify against real customer language.
 | Procurement | Intelligence | Blamed for a bad call | Conformity |
 | Homeowner, high-ticket | Approval or Acceptance | Rejection; making a fool of themselves | Social |
 | Founder / exec buyer | Significance or Strength/Power | Irrelevance; loss of control | Investment |
+| B2B SaaS founder / CEO (still owns marketing) | Significance or Strength/Power | Irrelevance; losing deals to a shortlist they never saw | Investment or Novelty |
+| B2B SaaS marketing lead (Head / VP Marketing, Growth, Demand Gen) | Intelligence or Approval | Blamed for a pipeline miss; recommending the wrong vendor | Investment, or Conformity only where peer teams really do it |
 
 ---
 

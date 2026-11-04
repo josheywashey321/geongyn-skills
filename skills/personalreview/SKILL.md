@@ -24,10 +24,11 @@ If a field is missing, research it. Don't ask Josh to fill in what you can find.
 
 ## Sources of truth (in this order)
 
-1. The **ai-business-recommendation-geo** skill — for how engines actually retrieve and who gets recommended. Follow its priority order (GBP + reviews first for local; **for the primary building-products ICP the order is different — see the addendum at the end**; listicles are *corroboration only*, never a primary lever).
-2. **`C:\Users\joshr\geongyn-marketing\plan\final_plan.md`** — for ICP (§2), pricing logic (§8), and positioning. This is the live source. Section 2 also carries the correction that building products is *not* an unoccupied vertical — never pitch it as empty.
-3. **[references/research-protocol.md](references/research-protocol.md)** ([raw](https://raw.githubusercontent.com/josheywashey321/geongyn-skills/master/skills/personalreview/references/research-protocol.md)) — the shared retrieval pass: which agent-reach channels to run, in what order, and how to tag what each finding is worth.
-4. Live research on the prospect (Step 0 below).
+1. **`C:\Users\joshr\geongyn-marketing\plan\saas-pivot-2026-11.md`** — who Geongyn sells to since 2026-11-03: **B2B SaaS first, building-product manufacturers second.** Where any other source says manufacturers are the only or main niche, this one wins. Prices come from **`C:\Users\joshr\geongyn-marketing\runbook\fixed-pricing-2026-10.md`** (locked tiers; they never move).
+2. The **ai-business-recommendation-geo** skill — for how engines actually retrieve and who gets recommended. Follow its priority order (GBP + reviews first for local; **for SaaS and building products the order is different — see the addenda at the end**; listicles are *corroboration only* for local, but for SaaS the review sites and category listicles AI cites are a primary lever).
+3. **`C:\Users\joshr\geongyn-marketing\plan\final_plan.md`** — for ICP (§2), pricing logic (§8), and positioning. This is the live source. Section 2 also carries the correction that building products is *not* an unoccupied vertical — never pitch it as empty.
+4. **[references/research-protocol.md](references/research-protocol.md)** ([raw](https://raw.githubusercontent.com/josheywashey321/geongyn-skills/master/skills/personalreview/references/research-protocol.md)) — the shared retrieval pass: which agent-reach channels to run, in what order, and how to tag what each finding is worth.
+5. Live research on the prospect (Step 0 below).
 
 > **Note, 2026-07-28:** earlier versions of this skill cited a `geongyn-context.md` v1.2 as source #2. **That document could not be located** — not in Drive, not locally — and Josh confirmed he has no record of it either. It has been replaced by the plan file above, which is real, current, and version-controlled. Do not go looking for it.
 
@@ -47,10 +48,11 @@ If a field is missing, research it. Don't ask Josh to fill in what you can find.
 Gather, quietly:
 
 - **Business type** → determines everything downstream:
-  - *Building-product manufacturer / supplier* (**primary ICP** as of 2026-07-27 — see the addendum at the end) → structured product data, spec/technical content, dealer-network listings, trade directories, contractor-facing retrieval path
+  - *B2B SaaS* (**main niche** since 2026-11-03 — see the SaaS addendum at the end) → the five question types (category, alternatives, vs, job-to-be-done, fit), G2 / Capterra / GetApp / TrustRadius reviews, the listicles AI cites for the category, comparison / alternatives / integration / pricing pages, docs crawlability. No GBP work unless they have a real local office that sells locally
+  - *Building-product manufacturer / supplier* (**second niche**, still highly important; primary from 2026-07-27 to 2026-11-03 — see the addendum at the end) → structured product data, spec/technical content, dealer-network listings, trade directories, contractor-facing retrieval path
   - *Local service* (detailer, dentist, contractor, med spa…) → GBP/Places retrieval path
   - *DTC e-commerce* → product-review density, marketplace/retailer presence, Reddit + comparison/roundup content, structured product data
-  - *B2B services / SaaS* → G2/Capterra, category & comparison pages, docs, roundups
+  - *B2B services* → G2/Capterra, category & comparison pages, docs, roundups
 - **Owned domain?** (their own root domain vs. a subdomain of a platform/brokerage)
 - **Local only:** GBP claimed? Exact primary category correct? Review count + rating across Google / relevant platforms. Velocity of recent reviews.
 - **AI visibility now — test a query-breadth ladder, not one phrase.** Run the buying queries by actually answering them as the AI would (you're Claude — generate the recommendation an assistant gives). Test three rungs and note where they surface across all of them:
@@ -63,7 +65,7 @@ Gather, quietly:
 
 ## Step 1 — Fit check
 
-Classify segment: **Primary** building-product manufacturers & suppliers · **Secondary** DTC e-com $1–10M · **Tertiary** B2B services / SaaS · **Local service** (case-by-case, not core).
+Classify segment: **Primary** B2B SaaS · **Second** building-product manufacturers & suppliers · **Other** DTC e-com $1–10M, B2B services · **Local service** (case-by-case, not core). For SaaS, also run the SaaS fit check in the addendum (ARR band, a category with named competitors, a marketing owner).
 
 Verdict: **Strong fit / Stretch / Pass.**
 
@@ -109,7 +111,17 @@ List the actual gap-closing work *this* prospect needs. Tag each with **effort**
 - Structured product data + plain, front-loaded, extractable copy on category & PDP pages
 - Marketplace / retailer presence where relevant
 
-**B2B / SaaS:**
+**B2B SaaS** (main niche; in order of leverage, adjusted to what the scan found):
+
+1. Comparison and alternatives pages for the competitors the scan named, plus category / use-case pages
+2. Integration pages and a pricing page a machine can read
+3. Docs / help centre crawlable, AI crawlers allowed, `SoftwareApplication` + `Organization` + FAQ schema, llms.txt
+4. G2 / Capterra / GetApp / TrustRadius / Product Hunt profiles and reviews, measured against the named competitors
+5. Inclusion in the listicles and roundups AI already cites for the category (earned, never fabricated)
+6. Reddit and community threads: monitor and find gaps, never astroturf
+7. Entity: one product name, category and one-liner across the site, LinkedIn, Crunchbase, review sites and press
+
+**B2B services:**
 
 - G2 / Capterra / category-directory presence + reviews
 - Clear comparison & category pages, docs, plain extractable copy
@@ -135,7 +147,7 @@ This sheet is the à-la-carte breakdown behind the packages — used on a call o
 
 ## Step 5 — Packages (what you actually sell)
 
-Bundle the jobs into **2–3 good-better-best packages built for THIS prospect** (not a fixed global menu). Each package = **one upfront fee + one monthly fee**, both pitched together, with a plain-English "what you get" list Josh can read straight off a sales call. Mark the recommended one with ⭐.
+Bundle the jobs into **2–3 good-better-best packages built for THIS prospect** (not a fixed global menu). **SaaS prospects get the locked tiers instead** (Found / Recommended / Dominant, see the SaaS addendum): the scope inside each tier is tailored to the scan, the price is not. Each package = **one upfront fee + one monthly fee**, both pitched together, with a plain-English "what you get" list Josh can read straight off a sales call. Mark the recommended one with ⭐.
 
 Standard shape (rename per prospect):
 
@@ -161,7 +173,7 @@ Rules:
 
 **Price by niche — every time.** Identical scope is worth wildly different amounts depending on the prospect's economics; two prospects with the same job list should often get *different* prices. Never reuse a prior prospect's numbers as a template — re-derive from *their* niche. First establish two things:
 
-- **What one new customer is worth to them** — deal size × margin × repeat / lifetime value. For building products this is almost always an **account**, not an order (see addendum).
+- **What one new customer is worth to them** — deal size × margin × repeat / lifetime value. For building products this is almost always an **account**, not an order (see addendum). For SaaS it's **ACV × lifetime** (see the SaaS addendum).
 - **How healthy their margins are** — fat-margin service niches price on value; thin-margin volume businesses price closer to cost + a modest premium, because the number has to survive their P&L. A great value story a prospect's margins can't digest still doesn't close.
 
 Then build the number in three moves:
@@ -172,6 +184,7 @@ Then build the number in three moves:
 
 Rough niche calibration (a starting instinct, not a rule — always sanity-check against the prospect's real numbers):
 
+- **B2B SaaS** (main niche): value ceiling = ACV × customer lifetime × plausible new customers a year from AI answers. The price is a locked tier, never a custom number; the ceiling decides which tier to lead with and whether the deal is worth taking. See the SaaS addendum.
 - **High-margin / high-LTV** (med spa, cosmetic & dental, PI law, custom builders): premium.
 - **Mid** (HVAC, roofing installers, boutique B2B services): moderate.
 - **Thin-margin / volume** (material wholesalers, manufacturers, lumber, commodity supply): leaner on a per-order read — **but see the addendum: price these on account value, not unit margin, or you will systematically underprice the primary ICP.**
@@ -329,7 +342,7 @@ For every task: **Claude** = produced in-chat / via tools. **Josh** = manual act
 
 ### Building-products fulfilment note (added 2026-07-27, corrected 2026-07-28)
 
-For the primary ICP, T2 and T3 carry most of the weight. Getting gauge / profile / span / finish / warranty data out of the client's PDFs and into extractable, structured on-page content is the single highest-impact fix for a manufacturer.
+For building-product clients, T2 and T3 carry most of the weight. Getting gauge / profile / span / finish / warranty data out of the client's PDFs and into extractable, structured on-page content is the single highest-impact fix for a manufacturer.
 
 **Do NOT offer to author specification sheets.** Geongyn does not provide that service — the Wise Line job was a one-off and is not a service line (Josh, 2026-07-28). Never quote it, never list it, never imply the capability. What is on offer is *republishing specification data the client already has* in a readable, structured form.
 
@@ -337,12 +350,36 @@ For the primary ICP, T2 and T3 carry most of the weight. Getting gauge / profile
 
 ---
 
-## Addendum — primary ICP change (2026-07-27)
+## Addendum — building-products ICP (2026-07-27; second niche since 2026-11-03)
 
-**Primary ICP is now building-product manufacturers and suppliers**, Ontario first: metal roofing and steel building products (priority lane), lumber yards and building-supply dealers, windows/doors/siding/cladding, concrete/precast/masonry. DTC e-commerce moves to secondary.
+*Since 2026-11-03 B2B SaaS is the main niche (SaaS addendum below) and building products the second, still highly important. Everything in this addendum still applies to building-product prospects.*
+
+**Primary ICP became building-product manufacturers and suppliers on 2026-07-27**, Ontario first: metal roofing and steel building products (priority lane), lumber yards and building-supply dealers, windows/doors/siding/cladding, concrete/precast/masonry. DTC e-commerce moves to secondary.
 
 **The pricing consequence, which matters most:** Step 6's niche calibration files manufacturers and material wholesalers under thin-margin/lean pricing. Read literally, that underprices the primary ICP on every deal. The correction:
 
 > **In building products the buyer is a contractor, builder, architect or spec-writer, and they convert into an account, not an order.** One contractor who begins specifying a manufacturer's product is worth **$50k–300k+ over several years**. Set the value ceiling from account value × plausible accounts won per year — never from per-unit margin.
 
 This is consistent with Step 6's own instruction to "anchor to the volume of orders won over time, not a single sale." Apply it as the default for this segment, and state the account-value anchor explicitly in the quote math's **Value anchor** line so the number is defensible on the call.
+
+## Addendum — B2B SaaS, the main niche (2026-11-03)
+
+Source of truth: `C:\Users\joshr\geongyn-marketing\plan\saas-pivot-2026-11.md`. B2B SaaS is about 2 of every 3 prospects: Canada first (Toronto, Waterloo, Ottawa, Montreal, Vancouver, Calgary), then the US.
+
+**SaaS fit check** (all three, on top of Step 1's auto-flags):
+- **ARR band:** seed to Series C, roughly US$1M–50M ARR, 10–300 staff. Over about US$100M ARR is out unless it's a subsidiary or one product line (a wedge).
+- **A real category with named competitors:** the scan's category, alternatives and vs questions return a named list. If AI can't name anyone in the category, there's no shortlist to get onto. Flag it.
+- **A marketing owner exists:** a Head / VP of Marketing, Head of Growth, Demand Gen lead or CMO, or a founder under about US$5M ARR who still runs marketing. Nobody to own the work = delivery risk.
+- **Out of scope:** consumer apps, games, crypto/web3, agencies dressed up as SaaS, pre-product startups.
+
+**Value ceiling** (quote math, Step 6): **ACV × customer lifetime × plausible new customers a year from AI answers.** A won customer is ACV × lifetime, never a one-off sale: a US$12k ACV customer kept three years is US$36k. Take ACV from their pricing page or an honest estimate (label it `[inferred]`), lifetime from what they publish or a stated assumption. Put the math in the **Value anchor** line and say it out loud on the call before naming a price.
+
+**Price: the locked tiers, never a custom number.** Found / Recommended (anchor) / Dominant, each a setup fee plus a monthly fee, tracking more buyer questions and competitors as you go up. The numbers live in Geongyn's private pricing sheet (`C:\Users\joshr\geongyn-marketing\runbook\fixed-pricing-2026-10.md`), not in this public repo.
+
+6-month minimum. Show all three every time. Prices never move to close: a cheaper ask drops a tier. The only discounts are prepayment terms. Full web design is a half-off add-on. Very large or multi-entity buyers: custom quote above Dominant.
+
+**How the review changes for SaaS:**
+- **Packages (Step 5)** are Found / Recommended / Dominant with the tier's scope tailored to this scan (which comparison pages, which review sites, which listicles). **Quote math (Step 6)** becomes: value ceiling vs. tier price, which tier to lead with, and TAKE / RAISE / PASS. RAISE means lead with a higher tier, never a custom price.
+- **Jobs (Step 3)** follow the B2B SaaS list. **No GBP work** unless they have a real local office that sells locally.
+- **Watch-outs (Step 8):** the category isn't empty (other agencies and AI-visibility tools already sell GEO to SaaS; check `competitive-intel/saas-geo-landscape.md` before naming anyone), and Geongyn has **no SaaS client result yet**. Local results are "we've moved AI answers before", never SaaS proof.
+- **What's honestly Geongyn's on the call:** we do the work (we build the comparison, alternatives, category, integration and pricing pages ourselves), a live scan before they buy, monthly re-scans with share of voice reported openly, and we're Canadian (only where it's true and relevant).

@@ -45,14 +45,15 @@ curl -s "https://r.jina.ai/https://example.com"
 curl -s -L "https://example.com" | grep -ioE 'application/ld\+json|<title>[^<]*|og:[a-z]+|name="description"'
 ```
 
-Pages worth the pass: home, main product/category, about, contact, dealers / where-to-buy, one spec or technical page.
+Pages worth the pass: home, main product/category, about, contact, dealers / where-to-buy, one spec or technical page. **SaaS:** home, pricing, one comparison or alternatives page, one integration page, one docs / help-centre page, and `robots.txt` (are AI crawlers allowed?).
 
 What it measures — this is the step that converts guesses into findings:
 
 - Jina returns thin or empty text while the page looks fine in a browser → the content is JS-rendered, image-baked, or PDF-trapped. **That is the site-readability score, measured rather than assumed.**
 - No `application/ld+json` → no structured data. Straightforward, checkable.
 - Business name / address / phone differing across pages → entity inconsistency, with the specific pages as evidence.
-- Spec links resolving to PDFs → the single highest-value finding for the building-products ICP.
+- Spec links resolving to PDFs → the single highest-value finding for building-product manufacturers.
+- **SaaS:** pricing that's "contact sales" only, no comparison / alternatives pages, docs a crawler can't reach, no `SoftwareApplication` schema → the highest-value findings for B2B SaaS (the main niche since 2026-11-03).
 
 *Fallback:* `WebFetch` the same URLs. Its cleaned text is a **weaker** readability proxy than raw Jina — it can make an unreadable site look fine. Say so rather than scoring it as if measured.
 
@@ -71,6 +72,8 @@ Run, adapted to the prospect:
 - `[business name]` alone — what the internet says they *are* (entity check)
 - `[business name] reviews`
 - `[category] association / directory [region]`
+
+**SaaS leads** swap the last two lines for: `[product] reviews` on G2 / Capterra / GetApp / TrustRadius, `best [category] software` listicles and roundups, and `[top competitor] alternatives`, so you see which review sites and listicles get cited for the category.
 
 Yields cited-source presence, the roundup + directory target map, and competitor names you can print **because you retrieved them**.
 
@@ -93,9 +96,11 @@ Reddit is a genuine ChatGPT retrieval source, not a nice-to-have. If both routes
 
 Not an agent-reach channel. Use targeted search and fetch for the Google rating + count and whichever platforms matter for their type. If a rating won't surface at all, **that is itself the finding** (thin or under-optimized GBP) — record it as such, not as a blank.
 
+**SaaS:** the review signal is G2 / Capterra / GetApp / TrustRadius (and Product Hunt) count, rating and recency, against the competitors the scan named, not Google reviews. Entity consistency means the same product name, category and one-liner on the site, LinkedIn, Crunchbase and the review sites.
+
 ## R6 — Video / podcast
 
-Only when relevant — rare for building products. `yt-dlp` is zero-config and live by default.
+Only when relevant — rare for building products; for SaaS, product demos and founder podcasts can carry the category one-liner. `yt-dlp` is zero-config and live by default.
 
 ## Retrieval does not replace the live-prompt pass
 
