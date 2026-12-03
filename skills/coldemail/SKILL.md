@@ -21,9 +21,13 @@ This skill turns a single business URL into a complete, ready-to-send outreach p
 
 Who Geongyn sells to is set by `C:\Users\joshr\geongyn-marketing\plan\saas-pivot-2026-11.md`. Where this file and that one disagree, that one wins.
 
+**The email itself is locked for SaaS and manufacturer leads (2026-11-05).** Use Geongyn's locked cold email template, v3 (`outbound/email-template-v3.md` in the private marketing repo), word for word, Option 1 or Option 2, and change only the `{BLANKS}`. The blanks are the buyer search term and the two competitors, and both come from the scan. No signature: the sender adds the footer. No pricing and no stats. This skill still does everything around the email: the research, the AI check, the angle, the pitch, the likelihood and the internal price notes. The free-form voice, the "free audit" close and the approved examples below apply **only to local leads**. Where this file and v3 disagree on a SaaS or manufacturer email, v3 wins.
+
+**Recommended, not named (2026-11-28).** Being recommended is the goal: the AI tells the buyer to pick them, with a reason. Being named anywhere (a list, "also consider", a citation) is only the floor. In the check, record recommended and mentioned separately, and build the angle on whether they're recommended.
+
 The whole point is that the email must feel like it was written by a sharp human who *actually looked at their business* — not a mail-merge blast. Everything below serves that.
 
-For the underlying mechanics of *how* AI assistants pick and recommend local businesses (review targets, GBP category as kill-switch, per-engine levers, entity/Knowledge-Graph signals, schema behaviour), **invoke the `ai-business-recommendation-geo` skill** and lean on it. This skill is the outreach wrapper around that knowledge.
+For the underlying mechanics of *how* AI assistants pick and recommend local businesses (review targets, GBP category as kill-switch, per-engine levers, entity/Knowledge-Graph signals, schema behaviour), **invoke the `geongyn-delivery:ai-business-recommendation-geo` skill** (in Geongyn's private delivery plugin) and lean on it. This skill is the outreach wrapper around that knowledge.
 
 ## Portable use — no install required
 
@@ -80,7 +84,7 @@ Decide before the visibility check, because the check, the email and the price a
 - **Named, but under a competitor or described wrong** (the common case) → say exactly what AI credits the competitor for (more reviews, an alternatives page that frames the comparison, a clearer category line) and what it gets wrong or leaves out about them.
 - **Clear #1 on the category question** → don't pitch visibility. Pitch the questions they lose (alternatives, vs, fit), or defending the spot.
 
-**Voice, SaaS version.** The reader is the founder / CEO (under about US$5M ARR) or the Head / VP of Marketing, Head of Growth, Demand Gen lead or CMO (above that). Peer to peer, direct, a little technical. No "small business" talk, no local-owner warmth. Same structure as the approved emails: open on the real question you asked and who AI named, one hard fact early, one villain, then the ask. **The SaaS close:** offer the full scan or a 20-minute teardown of the AI answers for their category. There's no approved SaaS example yet, so match the rhythm of `references/email-examples.md` and keep the B2B register.
+**The SaaS email is v3, word for word,** with v3's SaaS wording swaps (for example "which competitors appear"). Who it goes to: the founder / CEO under about US$5M ARR, or the Head / VP of Marketing, Head of Growth, Demand Gen lead or CMO above that. Option 1's search term is the real buyer question from the scan. Option 2's two competitors are the two AI recommended ahead of them. If the scan didn't turn up two real competitors, use Option 1. The SaaS angle buckets above shape the pitch and the call, not the email's wording.
 
 **What Geongyn can honestly claim to a SaaS lead** (other agencies and tracking tools already sell GEO to SaaS, so never say Geongyn is the only one or that the category is empty):
 1. We do the work: we build the comparison, alternatives, category, integration and pricing pages and the site fixes ourselves, instead of handing advice to their content team.
@@ -92,7 +96,7 @@ Decide before the visibility check, because the check, the email and the price a
 
 ## Manufacturer path
 
-The buyer is a contractor, builder, architect or spec-writer, so the visibility check uses their questions: product and spec questions, "who makes [product] in [region]", dealer and regional supply questions. The pain points that usually bite: spec data trapped in PDFs, catalogues behind "call for pricing", no product structured data, dealer networks AI can't see. The value frame is **account value, not order value**: one contractor who starts specifying them is an account worth years of orders. Prices use the locked tiers (see "Price points by lead type").
+The buyer is a contractor, builder, architect or spec-writer, so the visibility check uses their questions: product and spec questions, "who makes [product] in [region]", dealer and regional supply questions. The pain points that usually bite: spec data trapped in PDFs, catalogues behind "call for pricing", no product structured data, dealer networks AI can't see. The value frame is **account value, not order value**: one contractor who starts specifying them is an account worth years of orders. Prices use the locked tiers (see "Price points by lead type"). **The email is v3, word for word** (Option 1 with the buyer's spec or supply question, or Option 2 with the two suppliers AI recommended instead).
 
 ## Research sequence
 
@@ -122,7 +126,9 @@ Two more tailoring rules that override the defaults:
 - **Only pitch a full website redesign when the site genuinely warrants it.** Dated GoDaddy/2016-era build with info trapped in PDFs → redesign is honest and strong. Already-modern site → do NOT pitch a rebuild (it reads as a canned upsell and kills trust); lead with GEO / entity optimization + light on-site enhancements instead.
 - **Match pain points to the actual gaps you found.** Draw from: no/weak Google reviews vs. walled-garden Facebook reviews, mis-/under-categorized GBP, no schema, reviews not surfaced on-site, entity/name confusion (a brand name that doesn't say what they are), info locked in PDFs/flip-books, no online ordering/reservations, incomplete NAP, socials not linked, no pricing/hours. Pick the two or three that bite hardest — don't list all of them.
 
-## Voice: how the email must read
+## Voice: how the email must read (local leads only)
+
+SaaS and manufacturer emails are v3, word for word; see the top of this file. This section is for local businesses.
 
 This is what Josh cares about most. The email is warm, human, and specific — like a knowledgeable person who noticed something, not a marketer running a sequence.
 
@@ -146,8 +152,10 @@ When in doubt about voice, read `references/email-examples.md` — five real, ap
 Produce all of this, in this order. Josh likes the research rendered as compact tables/snapshots.
 
 1. **Research snapshot** — a two-column table: business, location, contact, owner, socials, reviews, website. Flag standout facts, and mark anything you could not verify as unverified rather than filling the cell with a guess — a wrong review count or a competitor that doesn't exist is the fastest way to lose a lead in the reply.
-2. **AI-visibility check** — a plain-language mini-audit table with columns **Item · Finding · Health · Next action**, using 🟢/🟡/🔴 for health. Always cover: do they appear, where they rank, review strength, the key gap, and schema. Finish with a one-line "honest read" that states the angle.
-3. **The email** — subject + 1–2 alternate subjects, then the full body ready to send, then a short *italic* note explaining why it works (the hook, the villain, the close).
+2. **AI-visibility check** — a plain-language mini-audit table with columns **Item · Finding · Health · Next action**, using 🟢/🟡/🔴 for health. Always cover: are they recommended (picked with a reason) or only mentioned, where they rank, review strength, the key gap, and schema. Finish with a one-line "honest read" that states the angle.
+3. **The email.**
+   - **SaaS or manufacturer:** the v3 option you picked, with the blanks filled from the scan, plus one line on why that option. No alternate subjects and no signature: the subjects are fixed in v3, and the sender adds the footer.
+   - **Local:** a subject and 1–2 alternates, then the full body ready to send, then a short *italic* note on why it works (the hook, the villain, the close).
 4. **What to pitch** — the tailored offer stack, ordered, matched to the angle and the site's real state.
 5. **Likelihood of success** — a score out of 10 with honest reasoning (competitive set size, their sophistication, budget sensitivity, the strength of the hook, main risk).
 6. **Price points** — by lead type (see below). Local: a CAD table with a low-friction entry offer, optional retainer, and any rebuild. SaaS and manufacturer: the value frame first, then the locked tiers with the one you'd lead with marked.
